@@ -1,5 +1,3 @@
-## Objetives
-
 ### Connect to drone
 + Using wifi direct-ip
 + Using no-ip system to connect from internet
